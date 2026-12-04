@@ -3,7 +3,7 @@ name: Daily Free Item Claim
 on:
   # 매일 UTC 23:40 (한국시간 오전 8시 40분)에 실행
   schedule:
-    - cron: "0 0 * * *"
+    - cron: "40 23 * * *"
   # Actions 탭에서 직접 'Run workflow' 버튼으로 테스트할 수 있게 해주는 설정
   workflow_dispatch:
 
